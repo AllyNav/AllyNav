@@ -50,10 +50,10 @@
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
+| [`dlt-hub/dlt`](https://github.com/dlt-hub/dlt) | [**#4738** fix(typing): accept None in context manager __exit__ annotations](https://github.com/dlt-hub/dlt/pull/4738) | 🟢 Open | `Dec 08, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4626** feat(io): accept the Java gcs.user-project property](https://github.com/apache/iceberg-python/pull/4626) | 🟢 Open | `Dec 08, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4607** Use bisect for In predicates in metrics and manifest evaluators](https://github.com/apache/iceberg-python/pull/4607) | 🟢 Open | `Dec 08, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4608** feat(sql): accept the Java jdbc.init-catalog-tables and jdbc.schema-ver…](https://github.com/apache/iceberg-python/pull/4608) | 🟢 Open | `Dec 08, 2026` |
-| [`dlt-hub/dlt`](https://github.com/dlt-hub/dlt) | [**#4738** fix(typing): accept None in context manager __exit__ annotations](https://github.com/dlt-hub/dlt/pull/4738) | 🟢 Open | `Dec 06, 2026` |
 | [`sktime/sktime`](https://github.com/sktime/sktime) | [**#12092** [ENH] Vectorize Bartlett corrections in MultivariateGaussianScore](https://github.com/sktime/sktime/pull/12092) | 🟢 Open | `Dec 06, 2026` |
 | [`sktime/sktime`](https://github.com/sktime/sktime) | [**#12072** [ENH] Vectorize RankCost and RankScore interval evaluation with cumulat…](https://github.com/sktime/sktime/pull/12072) | 🟢 Open | `Dec 04, 2026` |
 
@@ -131,5 +131,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-08 08:16 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-08 23:13 UTC</code></sub>
 </p>
