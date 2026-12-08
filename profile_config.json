@@ -3,7 +3,7 @@
   "display_name": "Arunav Ghosh",
   "nameplate": "ARUNAV GHOSH",
   "location": "India",
-  "headline": "BS in Data Science & Applications · IIT Madras",
+  "headline": "AI, Data Science and Application · IIT Madras",
   "tagline": "Data Science · Machine Learning · Data Engineering · Open Source",
   "bio": "Building data systems, ML pipelines & agentic tools — coding innovations that bring change.",
   "skills": [
@@ -22,7 +22,7 @@
       "url": "https://github.com/AllyNav"
     },
     {
-      "label": "IIT Madras BS",
+      "label": "IIT Madras Undergraduate",
       "url": "https://study.iitm.ac.in/ds/"
     }
   ],
