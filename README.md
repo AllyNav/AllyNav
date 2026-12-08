@@ -9,7 +9,7 @@
 
 <p align="center">
   <sub>Monitor shows live recent commits &amp; PRs · Wall clock shows IST · Auto-refreshed via GitHub Actions</sub><br/>
-  <sub><a href="https://github.com/AllyNav">GitHub</a> · <a href="https://study.iitm.ac.in/ds/">IIT Madras BS</a></sub>
+  <sub><a href="https://github.com/AllyNav">GitHub</a> · <a href="https://study.iitm.ac.in/ds/">IIT Madras Undergraduate</a></sub>
 </p>
 
 <p align="center">
