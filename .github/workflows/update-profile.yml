@@ -11,6 +11,7 @@ on:
     paths:
       - "profile_config.json"
       - "scripts/generate_profile.py"
+      
 
 permissions:
   contents: write
