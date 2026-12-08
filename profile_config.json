@@ -1,0 +1,62 @@
+{
+  "username": "AllyNav",
+  "display_name": "Arunav Ghosh",
+  "nameplate": "ARUNAV GHOSH",
+  "location": "India",
+  "headline": "BS in Data Science & Applications · IIT Madras",
+  "tagline": "Data Science · Machine Learning · Data Engineering · Open Source",
+  "bio": "Building data systems, ML pipelines & agentic coding tools — love to code innovations that can bring a change.",
+  "skills": [
+    "Python",
+    "Data Science",
+    "Machine Learning",
+    "PyIceberg",
+    "sktime",
+    "dlt",
+    "SQL",
+    "TypeScript"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/AllyNav"
+    },
+    {
+      "label": "IIT Madras BS",
+      "url": "https://study.iitm.ac.in/ds/"
+    }
+  ],
+  "pr_filter": {
+    "exclude_own_repos": true,
+    "max_active_in_svg": 8,
+    "max_merged_in_svg": 8,
+    "max_active_in_table": 15,
+    "max_merged_in_table": 20
+  },
+  "featured_projects": [
+    {
+      "repo": "AllyNav/multi-harness-transition",
+      "description": "Declarative, hook-enforced multi-harness transition & runtime switching for autonomous coding agents.",
+      "language": "Python",
+      "sprite": "invader"
+    },
+    {
+      "repo": "AllyNav/Data-based-AI-chat-bot",
+      "description": "Data-grounded AI chatbot that ingests custom datasets to answer domain-specific questions.",
+      "language": "Python",
+      "sprite": "bot"
+    },
+    {
+      "repo": "AllyNav/BashyaSarthi",
+      "description": "Multilingual NLP utility for translating text into local Indian regional languages.",
+      "language": "Python",
+      "sprite": "globe"
+    },
+    {
+      "repo": "AllyNav/tds-project_2",
+      "description": "Automated data analysis & LLM-assisted insight pipeline built for IITM Tools in Data Science.",
+      "language": "Python",
+      "sprite": "chart"
+    }
+  ]
+}

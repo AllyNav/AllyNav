@@ -1,0 +1,45 @@
+name: Update Pixel Studio Profile
+
+on:
+  schedule:
+    # Refresh stats, commits, active PRs, and merged PRs every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "profile_config.json"
+      - "scripts/generate_profile.py"
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Pixel Studio SVGs and README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_profile.py
+
+      - name: Commit and push updated profile
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/
+          if git diff --staged --quiet; then
+            echo "No profile changes to commit."
+          else
+            git commit -m "chore(profile): refresh live GitHub stats and PRs"
+            git push
+          fi
