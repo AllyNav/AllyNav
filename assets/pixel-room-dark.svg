@@ -96,8 +96,8 @@
       <rect x="706" y="110" width="4" height="4" fill="#11151d"/>
       <rect x="686" y="90" width="4" height="4" fill="#11151d"/>
       <rect x="726" y="90" width="4" height="4" fill="#11151d"/>
-      <line x1="708" y1="92" x2="716.1" y2="102.2" stroke="#11151d" stroke-width="3.5" stroke-linecap="square"/>
-      <line x1="708" y1="92" x2="689.4" y2="96.0" stroke="#3fb950" stroke-width="2.5" stroke-linecap="square"/>
+      <line x1="708" y1="92" x2="720.4" y2="96.0" stroke="#11151d" stroke-width="3.5" stroke-linecap="square"/>
+      <line x1="708" y1="92" x2="696.8" y2="107.4" stroke="#3fb950" stroke-width="2.5" stroke-linecap="square"/>
       <rect x="706" y="90" width="4" height="4" fill="#11151d"/>
 
       <!-- Bookshelf 1 (Coding language books) -->
