@@ -45,12 +45,13 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Active Pull Requests (6)</b></summary>
+  <summary><b>🔗 Browse Active Pull Requests (7)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
 | [`dlt-hub/dlt`](https://github.com/dlt-hub/dlt) | [**#4738** fix(typing): accept None in context manager __exit__ annotations](https://github.com/dlt-hub/dlt/pull/4738) | 🟢 Open | `Dec 09, 2026` |
+| [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4669** feat(rest): accept Java rest.auth.type and basic auth properties](https://github.com/apache/iceberg-python/pull/4669) | 🟢 Open | `Dec 09, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4626** feat(io): accept the Java gcs.user-project property](https://github.com/apache/iceberg-python/pull/4626) | 🟢 Open | `Dec 08, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4607** Use bisect for In predicates in metrics and manifest evaluators](https://github.com/apache/iceberg-python/pull/4607) | 🟢 Open | `Dec 08, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4608** feat(sql): accept the Java jdbc.init-catalog-tables and jdbc.schema-ver…](https://github.com/apache/iceberg-python/pull/4608) | 🟢 Open | `Dec 08, 2026` |
@@ -131,5 +132,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-09 10:06 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-10 02:33 UTC</code></sub>
 </p>
