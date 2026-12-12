@@ -50,9 +50,9 @@
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
+| [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4607** Use bisect for In predicates in metrics and manifest evaluators](https://github.com/apache/iceberg-python/pull/4607) | 🟢 Open | `Dec 11, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4669** feat(rest): accept Java rest.auth.type and basic auth properties](https://github.com/apache/iceberg-python/pull/4669) | 🟢 Open | `Dec 09, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4626** feat(io): accept the Java gcs.user-project property](https://github.com/apache/iceberg-python/pull/4626) | 🟢 Open | `Dec 08, 2026` |
-| [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4607** Use bisect for In predicates in metrics and manifest evaluators](https://github.com/apache/iceberg-python/pull/4607) | 🟢 Open | `Dec 08, 2026` |
 | [`sktime/sktime`](https://github.com/sktime/sktime) | [**#12092** [ENH] Vectorize Bartlett corrections in MultivariateGaussianScore](https://github.com/sktime/sktime/pull/12092) | 🟢 Open | `Dec 06, 2026` |
 | [`sktime/sktime`](https://github.com/sktime/sktime) | [**#12072** [ENH] Vectorize RankCost and RankScore interval evaluation with cumulat…](https://github.com/sktime/sktime/pull/12072) | 🟢 Open | `Dec 04, 2026` |
 
@@ -132,5 +132,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-11 13:59 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-12 09:13 UTC</code></sub>
 </p>
