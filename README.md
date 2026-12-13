@@ -45,16 +45,19 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Active Pull Requests (11)</b></summary>
+  <summary><b>🔗 Browse Active Pull Requests (14)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
+| [`lballabio/QuantLib`](https://github.com/lballabio/QuantLib) | [**#3189** FalsePosition: use Illinois weighting and certified bracket stopping (p…](https://github.com/lballabio/QuantLib/pull/3189) | 🟢 Open | `Dec 13, 2026` |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30241** Fix #30229: detect TypePushdown conflicts with non-top-level casts](https://github.com/duckdb/duckdb/pull/30241) | 🟢 Open | `Dec 13, 2026` |
+| [`facebookresearch/faiss`](https://github.com/facebookresearch/faiss) | [**#6092** Validate caller-supplied output arrays are writable in Python wrappers](https://github.com/facebookresearch/faiss/pull/6092) | 🟢 Open | `Dec 13, 2026` |
+| [`lightgbm-org/LightGBM`](https://github.com/lightgbm-org/LightGBM) | [**#7580** [C++] Optimize WeightedPercentile with bit-identical stable LSD radix s…](https://github.com/lightgbm-org/LightGBM/pull/7580) | 🟢 Open | `Dec 13, 2026` |
+| [`lightgbm-org/LightGBM`](https://github.com/lightgbm-org/LightGBM) | [**#7579** [C++] Fix segfault serializing empty categorical BinMapper in distribut…](https://github.com/lightgbm-org/LightGBM/pull/7579) | 🟢 Open | `Dec 13, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30240** Fix #30231: match expected LogicalType when reusing materialized CTE ou…](https://github.com/duckdb/duckdb/pull/30240) | 🟢 Open | `Dec 13, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30242** Fix #30230: do not rewrite ROW_NUMBER() OVER () when scan is sampled or…](https://github.com/duckdb/duckdb/pull/30242) | 🟢 Open | `Dec 13, 2026` |
-| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30241** Fix #30229: detect TypePushdown conflicts with non-top-level casts](https://github.com/duckdb/duckdb/pull/30241) | 🟢 Open | `Dec 13, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30239** Fix #30222: do not repeat product() states in double-eager partial aggr…](https://github.com/duckdb/duckdb/pull/30239) | 🟢 Open | `Dec 12, 2026` |
-| [`lballabio/QuantLib`](https://github.com/lballabio/QuantLib) | [**#3189** FalsePosition: use Illinois weighting and certified bracket stopping (p…](https://github.com/lballabio/QuantLib/pull/3189) | 🟢 Open | `Dec 12, 2026` |
 | [`skfolio/skfolio`](https://github.com/skfolio/skfolio) | [**#579** feat(uncertainty-set): add box and diamond shapes to mu uncertainty sets](https://github.com/skfolio/skfolio/pull/579) | 🟢 Open | `Dec 12, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4669** feat(rest): accept Java rest.auth.type and basic auth properties](https://github.com/apache/iceberg-python/pull/4669) | 🟢 Open | `Dec 12, 2026` |
 | [`sktime/sktime`](https://github.com/sktime/sktime) | [**#12092** [ENH] Vectorize Bartlett corrections in MultivariateGaussianScore](https://github.com/sktime/sktime/pull/12092) | 🟢 Open | `Dec 12, 2026` |
@@ -138,5 +141,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-13 04:00 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-13 21:00 UTC</code></sub>
 </p>
