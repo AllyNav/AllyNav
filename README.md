@@ -45,15 +45,21 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Active Pull Requests (5)</b></summary>
+  <summary><b>🔗 Browse Active Pull Requests (11)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30240** Fix #30231: match expected LogicalType when reusing materialized CTE ou…](https://github.com/duckdb/duckdb/pull/30240) | 🟢 Open | `Dec 13, 2026` |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30242** Fix #30230: do not rewrite ROW_NUMBER() OVER () when scan is sampled or…](https://github.com/duckdb/duckdb/pull/30242) | 🟢 Open | `Dec 13, 2026` |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30241** Fix #30229: detect TypePushdown conflicts with non-top-level casts](https://github.com/duckdb/duckdb/pull/30241) | 🟢 Open | `Dec 13, 2026` |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30239** Fix #30222: do not repeat product() states in double-eager partial aggr…](https://github.com/duckdb/duckdb/pull/30239) | 🟢 Open | `Dec 12, 2026` |
+| [`lballabio/QuantLib`](https://github.com/lballabio/QuantLib) | [**#3189** FalsePosition: use Illinois weighting and certified bracket stopping (p…](https://github.com/lballabio/QuantLib/pull/3189) | 🟢 Open | `Dec 12, 2026` |
+| [`skfolio/skfolio`](https://github.com/skfolio/skfolio) | [**#579** feat(uncertainty-set): add box and diamond shapes to mu uncertainty sets](https://github.com/skfolio/skfolio/pull/579) | 🟢 Open | `Dec 12, 2026` |
+| [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4669** feat(rest): accept Java rest.auth.type and basic auth properties](https://github.com/apache/iceberg-python/pull/4669) | 🟢 Open | `Dec 12, 2026` |
+| [`sktime/sktime`](https://github.com/sktime/sktime) | [**#12092** [ENH] Vectorize Bartlett corrections in MultivariateGaussianScore](https://github.com/sktime/sktime/pull/12092) | 🟢 Open | `Dec 12, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4607** Use bisect for In predicates in metrics and manifest evaluators](https://github.com/apache/iceberg-python/pull/4607) | 🟢 Open | `Dec 11, 2026` |
-| [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4669** feat(rest): accept Java rest.auth.type and basic auth properties](https://github.com/apache/iceberg-python/pull/4669) | 🟢 Open | `Dec 09, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4626** feat(io): accept the Java gcs.user-project property](https://github.com/apache/iceberg-python/pull/4626) | 🟢 Open | `Dec 08, 2026` |
-| [`sktime/sktime`](https://github.com/sktime/sktime) | [**#12092** [ENH] Vectorize Bartlett corrections in MultivariateGaussianScore](https://github.com/sktime/sktime/pull/12092) | 🟢 Open | `Dec 06, 2026` |
 | [`sktime/sktime`](https://github.com/sktime/sktime) | [**#12072** [ENH] Vectorize RankCost and RankScore interval evaluation with cumulat…](https://github.com/sktime/sktime/pull/12072) | 🟢 Open | `Dec 04, 2026` |
 
 </details>
@@ -132,5 +138,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-12 09:13 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-13 04:00 UTC</code></sub>
 </p>
