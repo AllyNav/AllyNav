@@ -45,13 +45,16 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Active Pull Requests (11)</b></summary>
+  <summary><b>🔗 Browse Active Pull Requests (14)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
-| [`lballabio/QuantLib`](https://github.com/lballabio/QuantLib) | [**#3189** FalsePosition: use Illinois weighting and certified bracket stopping (p…](https://github.com/lballabio/QuantLib/pull/3189) | 🟢 Open | `Dec 14, 2026` |
+| [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4812** chore(typing): re-enable invalid-explicit-return ty rule](https://github.com/apache/iceberg-python/pull/4812) | 🟢 Open | `Dec 15, 2026` |
+| [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4813** chore(typing): re-enable incompatible-method-override ty rule](https://github.com/apache/iceberg-python/pull/4813) | 🟢 Open | `Dec 15, 2026` |
+| [`statsmodels/statsmodels`](https://github.com/statsmodels/statsmodels) | [**#12145** BUG: fix Paule-Mandel tau2 estimate when tau2_start exceeds root](https://github.com/statsmodels/statsmodels/pull/12145) | 🟢 Open | `Dec 15, 2026` |
 | [`facebookresearch/faiss`](https://github.com/facebookresearch/faiss) | [**#6092** Validate caller-supplied output arrays are writable in Python wrappers](https://github.com/facebookresearch/faiss/pull/6092) | 🟢 Open | `Dec 14, 2026` |
+| [`lballabio/QuantLib`](https://github.com/lballabio/QuantLib) | [**#3189** FalsePosition: use Illinois weighting and certified bracket stopping (p…](https://github.com/lballabio/QuantLib/pull/3189) | 🟢 Open | `Dec 14, 2026` |
 | [`skfolio/skfolio`](https://github.com/skfolio/skfolio) | [**#579** feat(uncertainty-set): add box and diamond shapes to mu uncertainty sets](https://github.com/skfolio/skfolio/pull/579) | 🟢 Open | `Dec 14, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30242** Fix #30230: do not rewrite ROW_NUMBER() OVER () when scan is sampled or…](https://github.com/duckdb/duckdb/pull/30242) | 🟢 Open | `Dec 14, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30241** Fix #30229: detect TypePushdown conflicts with non-top-level casts](https://github.com/duckdb/duckdb/pull/30241) | 🟢 Open | `Dec 14, 2026` |
@@ -139,5 +142,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-14 12:54 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-15 13:45 UTC</code></sub>
 </p>
