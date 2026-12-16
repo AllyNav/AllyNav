@@ -358,6 +358,53 @@ def fetch_github_data(username: str, token: str, exclude_own: bool) -> dict[str,
     active_prs = parse_prs(open_resp.get("items", []))
     merged_prs = parse_prs(merged_resp.get("items", []))
 
+    # 3b. Include closed-but-internally-landed PRs (e.g. Meta Phabricator / meta-codesync,
+    # Google Copybara) where GitHub marks the PR closed rather than merged, even though
+    # a commit authored by the user closed the PR on the default branch.
+    try:
+        q_closed = urllib.parse.quote(f"is:pr author:{username} is:closed is:unmerged is:public")
+        closed_resp = gh_request(
+            f"https://api.github.com/search/issues?q={q_closed}&sort=updated&order=desc&per_page=30",
+            token,
+        )
+        seen_urls = {pr["url"] for pr in merged_prs}
+        for pr in parse_prs(closed_resp.get("items", [])):
+            if pr["url"] in seen_urls:
+                continue
+            try:
+                ev_list = gh_request(
+                    f"https://api.github.com/repos/{pr['repo']}/issues/{pr['number']}/events?per_page=50",
+                    token,
+                )
+            except Exception:
+                continue
+            landed_commits = [
+                ev.get("commit_id")
+                for ev in ev_list
+                if isinstance(ev, dict) and ev.get("event") == "closed" and ev.get("commit_id")
+            ]
+            if not landed_commits:
+                continue
+            landed = False
+            for sha in landed_commits:
+                try:
+                    c_info = gh_request(
+                        f"https://api.github.com/repos/{pr['repo']}/commits/{sha}",
+                        token,
+                    )
+                except Exception:
+                    continue
+                c_author = ((c_info.get("author") or {}).get("login") or "").lower()
+                if c_author == username.lower():
+                    landed = True
+                    break
+            if landed:
+                merged_prs.append(pr)
+                seen_urls.add(pr["url"])
+        merged_prs.sort(key=lambda p: p.get("closed_at") or p.get("updated_at") or "", reverse=True)
+    except Exception:
+        pass
+
     # 4. Recent public events for CRT monitor lines
     terminal_lines: list[str] = []
     try:
