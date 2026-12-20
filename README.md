@@ -50,8 +50,8 @@
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
+| [`statsmodels/statsmodels`](https://github.com/statsmodels/statsmodels) | [**#12145** BUG: fix Paule-Mandel tau2 estimate when tau2_start exceeds root](https://github.com/statsmodels/statsmodels/pull/12145) | 🟢 Open | `Dec 20, 2026` |
 | [`lballabio/QuantLib`](https://github.com/lballabio/QuantLib) | [**#3189** FalsePosition: use Illinois weighting and certified bracket stopping (p…](https://github.com/lballabio/QuantLib/pull/3189) | 🟢 Open | `Dec 19, 2026` |
-| [`statsmodels/statsmodels`](https://github.com/statsmodels/statsmodels) | [**#12145** BUG: fix Paule-Mandel tau2 estimate when tau2_start exceeds root](https://github.com/statsmodels/statsmodels/pull/12145) | 🟢 Open | `Dec 17, 2026` |
 | [`skfolio/skfolio`](https://github.com/skfolio/skfolio) | [**#579** feat(uncertainty-set): add box and diamond shapes to mu uncertainty sets](https://github.com/skfolio/skfolio/pull/579) | 🟢 Open | `Dec 14, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30242** Fix #30230: do not rewrite ROW_NUMBER() OVER () when scan is sampled or…](https://github.com/duckdb/duckdb/pull/30242) | 🟢 Open | `Dec 14, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30241** Fix #30229: detect TypePushdown conflicts with non-top-level casts](https://github.com/duckdb/duckdb/pull/30241) | 🟢 Open | `Dec 14, 2026` |
@@ -142,5 +142,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-19 20:57 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-20 03:57 UTC</code></sub>
 </p>
