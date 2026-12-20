@@ -45,11 +45,12 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Active Pull Requests (13)</b></summary>
+  <summary><b>🔗 Browse Active Pull Requests (14)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
+| [`apache/airflow`](https://github.com/apache/airflow) | [**#79439** Check existing task instances in _get_new_task_ids for only_new clear](https://github.com/apache/airflow/pull/79439) | 🟢 Open | `Dec 20, 2026` |
 | [`numba/numba`](https://github.com/numba/numba) | [**#11071** Check both inner dimensions before returning zeros in dot_2_*](https://github.com/numba/numba/pull/11071) | 🟢 Open | `Dec 20, 2026` |
 | [`numba/numba`](https://github.com/numba/numba) | [**#11070** Use c_size_t for parallel chunksize ctypes bindings](https://github.com/numba/numba/pull/11070) | 🟢 Open | `Dec 20, 2026` |
 | [`statsmodels/statsmodels`](https://github.com/statsmodels/statsmodels) | [**#12145** BUG: fix Paule-Mandel tau2 estimate when tau2_start exceeds root](https://github.com/statsmodels/statsmodels/pull/12145) | 🟢 Open | `Dec 20, 2026` |
@@ -144,5 +145,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-20 11:44 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-20 13:54 UTC</code></sub>
 </p>
