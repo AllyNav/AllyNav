@@ -45,11 +45,13 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Active Pull Requests (11)</b></summary>
+  <summary><b>🔗 Browse Active Pull Requests (13)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
+| [`numba/numba`](https://github.com/numba/numba) | [**#11071** Check both inner dimensions before returning zeros in dot_2_*](https://github.com/numba/numba/pull/11071) | 🟢 Open | `Dec 20, 2026` |
+| [`numba/numba`](https://github.com/numba/numba) | [**#11070** Use c_size_t for parallel chunksize ctypes bindings](https://github.com/numba/numba/pull/11070) | 🟢 Open | `Dec 20, 2026` |
 | [`statsmodels/statsmodels`](https://github.com/statsmodels/statsmodels) | [**#12145** BUG: fix Paule-Mandel tau2 estimate when tau2_start exceeds root](https://github.com/statsmodels/statsmodels/pull/12145) | 🟢 Open | `Dec 20, 2026` |
 | [`lballabio/QuantLib`](https://github.com/lballabio/QuantLib) | [**#3189** FalsePosition: use Illinois weighting and certified bracket stopping (p…](https://github.com/lballabio/QuantLib/pull/3189) | 🟢 Open | `Dec 19, 2026` |
 | [`skfolio/skfolio`](https://github.com/skfolio/skfolio) | [**#579** feat(uncertainty-set): add box and diamond shapes to mu uncertainty sets](https://github.com/skfolio/skfolio/pull/579) | 🟢 Open | `Dec 14, 2026` |
@@ -142,5 +144,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-20 03:57 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-20 11:44 UTC</code></sub>
 </p>
