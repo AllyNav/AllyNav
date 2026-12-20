@@ -45,12 +45,11 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Active Pull Requests (15)</b></summary>
+  <summary><b>🔗 Browse Active Pull Requests (14)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
-| [`mesa/mesa`](https://github.com/mesa/mesa) | [**#4928** Reject empty fields in experimental data collection datasets](https://github.com/mesa/mesa/pull/4928) | 🟢 Open | `Dec 20, 2026` |
 | [`apache/burr`](https://github.com/apache/burr) | [**#1108** Validate positive limit and non-negative offset in MCP pagination tools](https://github.com/apache/burr/pull/1108) | 🟢 Open | `Dec 20, 2026` |
 | [`apache/airflow`](https://github.com/apache/airflow) | [**#79439** Check existing task instances in _get_new_task_ids for only_new clear](https://github.com/apache/airflow/pull/79439) | 🟢 Open | `Dec 20, 2026` |
 | [`numba/numba`](https://github.com/numba/numba) | [**#11071** Check both inner dimensions before returning zeros in dot_2_*](https://github.com/numba/numba/pull/11071) | 🟢 Open | `Dec 20, 2026` |
@@ -147,5 +146,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-20 16:57 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-20 21:11 UTC</code></sub>
 </p>
