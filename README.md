@@ -45,15 +45,16 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Active Pull Requests (14)</b></summary>
+  <summary><b>🔗 Browse Active Pull Requests (15)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
+| [`mesa/mesa`](https://github.com/mesa/mesa) | [**#4928** Reject empty fields in experimental data collection datasets](https://github.com/mesa/mesa/pull/4928) | 🟢 Open | `Dec 20, 2026` |
+| [`apache/burr`](https://github.com/apache/burr) | [**#1108** Validate positive limit and non-negative offset in MCP pagination tools](https://github.com/apache/burr/pull/1108) | 🟢 Open | `Dec 20, 2026` |
 | [`apache/airflow`](https://github.com/apache/airflow) | [**#79439** Check existing task instances in _get_new_task_ids for only_new clear](https://github.com/apache/airflow/pull/79439) | 🟢 Open | `Dec 20, 2026` |
 | [`numba/numba`](https://github.com/numba/numba) | [**#11071** Check both inner dimensions before returning zeros in dot_2_*](https://github.com/numba/numba/pull/11071) | 🟢 Open | `Dec 20, 2026` |
 | [`numba/numba`](https://github.com/numba/numba) | [**#11070** Use c_size_t for parallel chunksize ctypes bindings](https://github.com/numba/numba/pull/11070) | 🟢 Open | `Dec 20, 2026` |
-| [`statsmodels/statsmodels`](https://github.com/statsmodels/statsmodels) | [**#12145** BUG: fix Paule-Mandel tau2 estimate when tau2_start exceeds root](https://github.com/statsmodels/statsmodels/pull/12145) | 🟢 Open | `Dec 20, 2026` |
 | [`lballabio/QuantLib`](https://github.com/lballabio/QuantLib) | [**#3189** FalsePosition: use Illinois weighting and certified bracket stopping (p…](https://github.com/lballabio/QuantLib/pull/3189) | 🟢 Open | `Dec 19, 2026` |
 | [`skfolio/skfolio`](https://github.com/skfolio/skfolio) | [**#579** feat(uncertainty-set): add box and diamond shapes to mu uncertainty sets](https://github.com/skfolio/skfolio/pull/579) | 🟢 Open | `Dec 14, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30242** Fix #30230: do not rewrite ROW_NUMBER() OVER () when scan is sampled or…](https://github.com/duckdb/duckdb/pull/30242) | 🟢 Open | `Dec 14, 2026` |
@@ -78,11 +79,12 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Merged Pull Requests (7)</b></summary>
+  <summary><b>🔗 Browse Merged Pull Requests (8)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Merged |
 | :--- | :--- | :---: | :---: |
+| [`statsmodels/statsmodels`](https://github.com/statsmodels/statsmodels) | [**#12145** BUG: fix Paule-Mandel tau2 estimate when tau2_start exceeds root](https://github.com/statsmodels/statsmodels/pull/12145) | 🟣 Merged | `Dec 20, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4812** chore(typing): re-enable invalid-explicit-return ty rule](https://github.com/apache/iceberg-python/pull/4812) | 🟣 Merged | `Dec 16, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4813** chore(typing): widen timeout annotation in _RetryTimeoutHTTPAdapter.send](https://github.com/apache/iceberg-python/pull/4813) | 🟣 Merged | `Dec 16, 2026` |
 | [`facebookresearch/faiss`](https://github.com/facebookresearch/faiss) | [**#6092** Validate caller-supplied output arrays are writable in Python wrappers](https://github.com/facebookresearch/faiss/pull/6092) | 🟣 Merged | `Dec 15, 2026` |
@@ -145,5 +147,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-20 13:54 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-20 16:57 UTC</code></sub>
 </p>
