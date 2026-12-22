@@ -50,9 +50,9 @@
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
+| [`apache/burr`](https://github.com/apache/burr) | [**#1108** Validate positive limit and non-negative offset in MCP pagination tools](https://github.com/apache/burr/pull/1108) | 🟢 Open | `Dec 22, 2026` |
+| [`apache/airflow`](https://github.com/apache/airflow) | [**#79439** Check existing task instances in _get_new_task_ids for only_new clear](https://github.com/apache/airflow/pull/79439) | 🟢 Open | `Dec 22, 2026` |
 | [`sympy/sympy`](https://github.com/sympy/sympy) | [**#31892** integrals: preserve branch cuts when shifting in meijerint_indefinite](https://github.com/sympy/sympy/pull/31892) | 🟢 Open | `Dec 20, 2026` |
-| [`apache/burr`](https://github.com/apache/burr) | [**#1108** Validate positive limit and non-negative offset in MCP pagination tools](https://github.com/apache/burr/pull/1108) | 🟢 Open | `Dec 20, 2026` |
-| [`apache/airflow`](https://github.com/apache/airflow) | [**#79439** Check existing task instances in _get_new_task_ids for only_new clear](https://github.com/apache/airflow/pull/79439) | 🟢 Open | `Dec 20, 2026` |
 | [`numba/numba`](https://github.com/numba/numba) | [**#11071** Check both inner dimensions before returning zeros in dot_2_*](https://github.com/numba/numba/pull/11071) | 🟢 Open | `Dec 20, 2026` |
 | [`numba/numba`](https://github.com/numba/numba) | [**#11070** Use c_size_t for parallel chunksize ctypes bindings](https://github.com/numba/numba/pull/11070) | 🟢 Open | `Dec 20, 2026` |
 | [`lballabio/QuantLib`](https://github.com/lballabio/QuantLib) | [**#3189** FalsePosition: use Illinois weighting and certified bracket stopping (p…](https://github.com/lballabio/QuantLib/pull/3189) | 🟢 Open | `Dec 19, 2026` |
@@ -147,5 +147,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-22 13:37 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-22 22:48 UTC</code></sub>
 </p>
