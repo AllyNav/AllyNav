@@ -50,12 +50,12 @@
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
-| [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4626** feat(io): accept the Java gcs.user-project property](https://github.com/apache/iceberg-python/pull/4626) | 🟢 Open | `Dec 25, 2026` |
-| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30877** Fix #30846: populate numeric precision/radix/scale for unsigned integer…](https://github.com/duckdb/duckdb/pull/30877) | 🟢 Open | `Dec 25, 2026` |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30875** Fix #30845: reject uncastable UNION members in CastRules::ImplicitCast](https://github.com/duckdb/duckdb/pull/30875) | 🟢 Open | `Dec 26, 2026` |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30893** Fix #30795: resolve lateral SELECT aliases during macro overload select…](https://github.com/duckdb/duckdb/pull/30893) | 🟢 Open | `Dec 26, 2026` |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30873** Fix #30781: preserve throwing operands during statistics-based folding](https://github.com/duckdb/duckdb/pull/30873) | 🟢 Open | `Dec 26, 2026` |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30877** Fix #30846: populate numeric precision/radix/scale for unsigned integer…](https://github.com/duckdb/duckdb/pull/30877) | 🟢 Open | `Dec 26, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30826** Fix #30821: compare and hash nested INTERVAL constants by raw fields](https://github.com/duckdb/duckdb/pull/30826) | 🟢 Open | `Dec 25, 2026` |
 | [`apache/burr`](https://github.com/apache/burr) | [**#1108** Validate positive limit and non-negative offset in MCP pagination tools](https://github.com/apache/burr/pull/1108) | 🟢 Open | `Dec 25, 2026` |
-| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30875** Fix #30845: reject uncastable UNION members in CastRules::ImplicitCast](https://github.com/duckdb/duckdb/pull/30875) | 🟢 Open | `Dec 25, 2026` |
-| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30873** Fix #30781: preserve throwing operands during statistics-based folding](https://github.com/duckdb/duckdb/pull/30873) | 🟢 Open | `Dec 25, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30241** Fix #30229: detect TypePushdown conflicts with non-top-level casts](https://github.com/duckdb/duckdb/pull/30241) | 🟢 Open | `Dec 24, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30240** Fix #30231: match expected LogicalType when reusing materialized CTE ou…](https://github.com/duckdb/duckdb/pull/30240) | 🟢 Open | `Dec 24, 2026` |
 | [`apache/airflow`](https://github.com/apache/airflow) | [**#79439** Check existing task instances in _get_new_task_ids for only_new clear](https://github.com/apache/airflow/pull/79439) | 🟢 Open | `Dec 24, 2026` |
@@ -79,11 +79,12 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Merged Pull Requests (10)</b></summary>
+  <summary><b>🔗 Browse Merged Pull Requests (11)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Merged |
 | :--- | :--- | :---: | :---: |
+| [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4626** feat(io): accept the Java gcs.user-project property](https://github.com/apache/iceberg-python/pull/4626) | 🟣 Merged | `Dec 25, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30239** Fix #30222: do not repeat product() states in double-eager partial aggr…](https://github.com/duckdb/duckdb/pull/30239) | 🟣 Merged | `Dec 23, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30242** Fix #30230: do not rewrite ROW_NUMBER() OVER () when scan is sampled or…](https://github.com/duckdb/duckdb/pull/30242) | 🟣 Merged | `Dec 23, 2026` |
 | [`statsmodels/statsmodels`](https://github.com/statsmodels/statsmodels) | [**#12145** BUG: fix Paule-Mandel tau2 estimate when tau2_start exceeds root](https://github.com/statsmodels/statsmodels/pull/12145) | 🟣 Merged | `Dec 20, 2026` |
@@ -149,5 +150,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-25 22:33 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-26 04:55 UTC</code></sub>
 </p>
