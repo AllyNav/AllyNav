@@ -45,15 +45,17 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Active Pull Requests (20)</b></summary>
+  <summary><b>🔗 Browse Active Pull Requests (22)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30912** Fix #30787: prevent DESCRIBE from inheriting base column constraints on…](https://github.com/duckdb/duckdb/pull/30912) | 🟢 Open | `Dec 26, 2026` |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30911** Fix #30874: reject INSERT ON CONFLICT when table has INSERT and UPDATE/…](https://github.com/duckdb/duckdb/pull/30911) | 🟢 Open | `Dec 26, 2026` |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30873** Fix #30781: preserve throwing operands during statistics-based folding](https://github.com/duckdb/duckdb/pull/30873) | 🟢 Open | `Dec 26, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30875** Fix #30845: reject uncastable UNION members in CastRules::ImplicitCast](https://github.com/duckdb/duckdb/pull/30875) | 🟢 Open | `Dec 26, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30893** Fix #30795: resolve lateral SELECT aliases during macro overload select…](https://github.com/duckdb/duckdb/pull/30893) | 🟢 Open | `Dec 26, 2026` |
 | [`sympy/sympy`](https://github.com/sympy/sympy) | [**#31892** integrals: preserve branch cuts when shifting in meijerint_indefinite](https://github.com/sympy/sympy/pull/31892) | 🟢 Open | `Dec 26, 2026` |
-| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30873** Fix #30781: preserve throwing operands during statistics-based folding](https://github.com/duckdb/duckdb/pull/30873) | 🟢 Open | `Dec 26, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30877** Fix #30846: populate numeric precision/radix/scale for unsigned integer…](https://github.com/duckdb/duckdb/pull/30877) | 🟢 Open | `Dec 26, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30826** Fix #30821: compare and hash nested INTERVAL constants by raw fields](https://github.com/duckdb/duckdb/pull/30826) | 🟢 Open | `Dec 25, 2026` |
 | [`apache/burr`](https://github.com/apache/burr) | [**#1108** Validate positive limit and non-negative offset in MCP pagination tools](https://github.com/apache/burr/pull/1108) | 🟢 Open | `Dec 25, 2026` |
@@ -63,8 +65,6 @@
 | [`sympy/sympy`](https://github.com/sympy/sympy) | [**#31955** functions, simplify: expand negative proper rational gammas and simpl…](https://github.com/sympy/sympy/pull/31955) | 🟢 Open | `Dec 24, 2026` |
 | [`sympy/sympy`](https://github.com/sympy/sympy) | [**#31952** stats: use simplex support for MultivariateBetaDistribution](https://github.com/sympy/sympy/pull/31952) | 🟢 Open | `Dec 24, 2026` |
 | [`ranaroussi/quantstats`](https://github.com/ranaroussi/quantstats) | [**#623** Use prepared returns and non-null count in probabilistic_ratio](https://github.com/ranaroussi/quantstats/pull/623) | 🟢 Open | `Dec 24, 2026` |
-| [`numba/numba`](https://github.com/numba/numba) | [**#11071** Check both inner dimensions before returning zeros in dot_2_*](https://github.com/numba/numba/pull/11071) | 🟢 Open | `Dec 20, 2026` |
-| [`numba/numba`](https://github.com/numba/numba) | [**#11070** Use c_size_t for parallel chunksize ctypes bindings](https://github.com/numba/numba/pull/11070) | 🟢 Open | `Dec 20, 2026` |
 
 </details>
 
@@ -150,5 +150,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-26 12:35 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-26 21:29 UTC</code></sub>
 </p>
