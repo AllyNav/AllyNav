@@ -50,11 +50,11 @@
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30912** Fix #30787: prevent DESCRIBE from inheriting base column constraints on…](https://github.com/duckdb/duckdb/pull/30912) | 🟢 Open | `Dec 27, 2026` |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30893** Fix #30795: resolve lateral SELECT aliases during macro overload select…](https://github.com/duckdb/duckdb/pull/30893) | 🟢 Open | `Dec 27, 2026` |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30873** Fix #30781: preserve throwing operands during statistics-based folding](https://github.com/duckdb/duckdb/pull/30873) | 🟢 Open | `Dec 27, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30875** Fix #30845: reject uncastable UNION members in CastRules::ImplicitCast](https://github.com/duckdb/duckdb/pull/30875) | 🟢 Open | `Dec 27, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30911** Fix #30874: reject INSERT ON CONFLICT when table has INSERT and UPDATE/…](https://github.com/duckdb/duckdb/pull/30911) | 🟢 Open | `Dec 27, 2026` |
-| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30912** Fix #30787: prevent DESCRIBE from inheriting base column constraints on…](https://github.com/duckdb/duckdb/pull/30912) | 🟢 Open | `Dec 27, 2026` |
-| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30873** Fix #30781: preserve throwing operands during statistics-based folding](https://github.com/duckdb/duckdb/pull/30873) | 🟢 Open | `Dec 27, 2026` |
-| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30893** Fix #30795: resolve lateral SELECT aliases during macro overload select…](https://github.com/duckdb/duckdb/pull/30893) | 🟢 Open | `Dec 27, 2026` |
 | [`sympy/sympy`](https://github.com/sympy/sympy) | [**#31892** integrals: preserve branch cuts when shifting in meijerint_indefinite](https://github.com/sympy/sympy/pull/31892) | 🟢 Open | `Dec 26, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30877** Fix #30846: populate numeric precision/radix/scale for unsigned integer…](https://github.com/duckdb/duckdb/pull/30877) | 🟢 Open | `Dec 26, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30826** Fix #30821: compare and hash nested INTERVAL constants by raw fields](https://github.com/duckdb/duckdb/pull/30826) | 🟢 Open | `Dec 25, 2026` |
@@ -150,5 +150,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-27 04:43 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-27 12:47 UTC</code></sub>
 </p>
