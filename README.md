@@ -45,14 +45,16 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Active Pull Requests (21)</b></summary>
+  <summary><b>🔗 Browse Active Pull Requests (23)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30990** Fix #30923: do not pull projections across the LHS of RIGHT_SEMI / RIGH…](https://github.com/duckdb/duckdb/pull/30990) | 🟢 Open | `Dec 28, 2026` |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30893** Fix #30795: resolve lateral SELECT aliases during macro overload select…](https://github.com/duckdb/duckdb/pull/30893) | 🟢 Open | `Dec 28, 2026` |
+| [`lballabio/QuantLib`](https://github.com/lballabio/QuantLib) | [**#3291** Use consistent unlagged base observation date for inferred CPILeg base…](https://github.com/lballabio/QuantLib/pull/3291) | 🟢 Open | `Dec 28, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30873** Fix #30781: preserve throwing operands during statistics-based folding](https://github.com/duckdb/duckdb/pull/30873) | 🟢 Open | `Dec 28, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30911** Fix #30874: reject ON CONFLICT DO UPDATE on tables with UPDATE triggers](https://github.com/duckdb/duckdb/pull/30911) | 🟢 Open | `Dec 28, 2026` |
-| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30893** Fix #30795: resolve lateral SELECT aliases during macro overload select…](https://github.com/duckdb/duckdb/pull/30893) | 🟢 Open | `Dec 28, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30912** Fix #30787: prevent DESCRIBE from inheriting base column constraints on…](https://github.com/duckdb/duckdb/pull/30912) | 🟢 Open | `Dec 27, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30875** Fix #30845: reject uncastable UNION members in CastRules::ImplicitCast](https://github.com/duckdb/duckdb/pull/30875) | 🟢 Open | `Dec 27, 2026` |
 | [`sympy/sympy`](https://github.com/sympy/sympy) | [**#31892** integrals: preserve branch cuts when shifting in meijerint_indefinite](https://github.com/sympy/sympy/pull/31892) | 🟢 Open | `Dec 26, 2026` |
@@ -63,8 +65,6 @@
 | [`apache/airflow`](https://github.com/apache/airflow) | [**#79439** Check existing task instances in _get_new_task_ids for only_new clear](https://github.com/apache/airflow/pull/79439) | 🟢 Open | `Dec 24, 2026` |
 | [`sympy/sympy`](https://github.com/sympy/sympy) | [**#31955** functions, simplify: expand negative proper rational gammas and simpl…](https://github.com/sympy/sympy/pull/31955) | 🟢 Open | `Dec 24, 2026` |
 | [`sympy/sympy`](https://github.com/sympy/sympy) | [**#31952** stats: use simplex support for MultivariateBetaDistribution](https://github.com/sympy/sympy/pull/31952) | 🟢 Open | `Dec 24, 2026` |
-| [`ranaroussi/quantstats`](https://github.com/ranaroussi/quantstats) | [**#623** Use prepared returns and non-null count in probabilistic_ratio](https://github.com/ranaroussi/quantstats/pull/623) | 🟢 Open | `Dec 24, 2026` |
-| [`numba/numba`](https://github.com/numba/numba) | [**#11071** Check both inner dimensions before returning zeros in dot_2_*](https://github.com/numba/numba/pull/11071) | 🟢 Open | `Dec 20, 2026` |
 
 </details>
 
@@ -151,5 +151,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-28 15:47 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-29 01:32 UTC</code></sub>
 </p>
