@@ -45,7 +45,7 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Active Pull Requests (22)</b></summary>
+  <summary><b>🔗 Browse Active Pull Requests (21)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Updated |
@@ -57,7 +57,6 @@
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30912** Fix #30787: prevent DESCRIBE from inheriting base column constraints on…](https://github.com/duckdb/duckdb/pull/30912) | 🟢 Open | `Dec 27, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30875** Fix #30845: reject uncastable UNION members in CastRules::ImplicitCast](https://github.com/duckdb/duckdb/pull/30875) | 🟢 Open | `Dec 27, 2026` |
 | [`sympy/sympy`](https://github.com/sympy/sympy) | [**#31892** integrals: preserve branch cuts when shifting in meijerint_indefinite](https://github.com/sympy/sympy/pull/31892) | 🟢 Open | `Dec 26, 2026` |
-| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30826** Fix #30821: compare and hash nested INTERVAL constants by raw fields](https://github.com/duckdb/duckdb/pull/30826) | 🟢 Open | `Dec 25, 2026` |
 | [`apache/burr`](https://github.com/apache/burr) | [**#1108** Validate positive limit and non-negative offset in MCP pagination tools](https://github.com/apache/burr/pull/1108) | 🟢 Open | `Dec 25, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30241** Fix #30229: detect TypePushdown conflicts with non-top-level casts](https://github.com/duckdb/duckdb/pull/30241) | 🟢 Open | `Dec 24, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30240** Fix #30231: match expected LogicalType when reusing materialized CTE ou…](https://github.com/duckdb/duckdb/pull/30240) | 🟢 Open | `Dec 24, 2026` |
@@ -65,6 +64,7 @@
 | [`sympy/sympy`](https://github.com/sympy/sympy) | [**#31955** functions, simplify: expand negative proper rational gammas and simpl…](https://github.com/sympy/sympy/pull/31955) | 🟢 Open | `Dec 24, 2026` |
 | [`sympy/sympy`](https://github.com/sympy/sympy) | [**#31952** stats: use simplex support for MultivariateBetaDistribution](https://github.com/sympy/sympy/pull/31952) | 🟢 Open | `Dec 24, 2026` |
 | [`ranaroussi/quantstats`](https://github.com/ranaroussi/quantstats) | [**#623** Use prepared returns and non-null count in probabilistic_ratio](https://github.com/ranaroussi/quantstats/pull/623) | 🟢 Open | `Dec 24, 2026` |
+| [`numba/numba`](https://github.com/numba/numba) | [**#11071** Check both inner dimensions before returning zeros in dot_2_*](https://github.com/numba/numba/pull/11071) | 🟢 Open | `Dec 20, 2026` |
 
 </details>
 
@@ -79,11 +79,12 @@
 </p>
 
 <details open>
-  <summary><b>🔗 Browse Merged Pull Requests (13)</b></summary>
+  <summary><b>🔗 Browse Merged Pull Requests (14)</b></summary>
   <br/>
 
 | Repository | Pull Request | Status | Merged |
 | :--- | :--- | :---: | :---: |
+| [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30826** Fix #30821: compare and hash nested INTERVAL constants by raw fields](https://github.com/duckdb/duckdb/pull/30826) | 🟣 Merged | `Dec 29, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30911** Fix #30874: reject ON CONFLICT DO UPDATE on tables with UPDATE triggers](https://github.com/duckdb/duckdb/pull/30911) | 🟣 Merged | `Dec 29, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30877** Fix #30846: populate numeric precision/radix/scale for unsigned integer…](https://github.com/duckdb/duckdb/pull/30877) | 🟣 Merged | `Dec 28, 2026` |
 | [`apache/iceberg-python`](https://github.com/apache/iceberg-python) | [**#4626** feat(io): accept the Java gcs.user-project property](https://github.com/apache/iceberg-python/pull/4626) | 🟣 Merged | `Dec 25, 2026` |
@@ -152,5 +153,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-29 14:40 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-29 23:11 UTC</code></sub>
 </p>
