@@ -50,6 +50,7 @@
 
 | Repository | Pull Request | Status | Updated |
 | :--- | :--- | :---: | :---: |
+| [`lballabio/QuantLib`](https://github.com/lballabio/QuantLib) | [**#3189** FalsePosition: use Illinois weighting and certified bracket stopping (p…](https://github.com/lballabio/QuantLib/pull/3189) | 🟢 Open | `Dec 30, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#31045** Fix #30885: do not specialize live functions using narrowed sibling-pre…](https://github.com/duckdb/duckdb/pull/31045) | 🟢 Open | `Dec 30, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#31046** Fix #30939: do not reuse pre-lock prefetched headers for on-disk or wri…](https://github.com/duckdb/duckdb/pull/31046) | 🟢 Open | `Dec 30, 2026` |
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30893** Fix #30795: resolve lateral SELECT aliases during macro overload select…](https://github.com/duckdb/duckdb/pull/30893) | 🟢 Open | `Dec 29, 2026` |
@@ -64,7 +65,6 @@
 | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | [**#30240** Fix #30231: match expected LogicalType when reusing materialized CTE ou…](https://github.com/duckdb/duckdb/pull/30240) | 🟢 Open | `Dec 24, 2026` |
 | [`apache/airflow`](https://github.com/apache/airflow) | [**#79439** Check existing task instances in _get_new_task_ids for only_new clear](https://github.com/apache/airflow/pull/79439) | 🟢 Open | `Dec 24, 2026` |
 | [`sympy/sympy`](https://github.com/sympy/sympy) | [**#31955** functions, simplify: expand negative proper rational gammas and simpl…](https://github.com/sympy/sympy/pull/31955) | 🟢 Open | `Dec 24, 2026` |
-| [`sympy/sympy`](https://github.com/sympy/sympy) | [**#31952** stats: use simplex support for MultivariateBetaDistribution](https://github.com/sympy/sympy/pull/31952) | 🟢 Open | `Dec 24, 2026` |
 
 </details>
 
@@ -153,5 +153,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-30 05:21 UTC</code></sub>
+  <sub>Pixel Studio Theme · Auto-updated on <code>2026-12-30 13:47 UTC</code></sub>
 </p>
